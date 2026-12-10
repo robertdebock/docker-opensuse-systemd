@@ -1,4 +1,4 @@
-FROM opensuse/leap
+FROM opensuse/leap:16.1
 
 LABEL maintainer="Robert de Bock <robert@meinit.nl>"
 LABEL build_date="2023-06-13"
