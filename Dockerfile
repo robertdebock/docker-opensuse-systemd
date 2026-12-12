@@ -1,7 +1,7 @@
-FROM opensuse/leap:16.1
+FROM opensuse/tumbleweed
 
 LABEL maintainer="Robert de Bock <robert@meinit.nl>"
-LABEL build_date="2026-12-10"
+LABEL build_date="2026-12-12"
 
 ENV container=docker
 

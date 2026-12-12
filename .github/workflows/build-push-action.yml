@@ -20,8 +20,6 @@ jobs:
         run: echo "short=${GITHUB_REF##*/}" >> "${GITHUB_ENV}"
       - name: Set tag
         run: echo "tag=${short/master/latest}" >> "${GITHUB_ENV}"
-      - name: Set version tag
-        run: echo "version=16.1" >> "${GITHUB_ENV}"
       - name: Build and push
         id: docker_build
         uses: docker/build-push-action@v2
@@ -29,4 +27,3 @@ jobs:
           push: true
           tags: |
             robertdebock/opensuse:${{ env.tag }}
-            robertdebock/opensuse:${{ env.version }}
